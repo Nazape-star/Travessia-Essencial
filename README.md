@@ -8,12 +8,12 @@ A página apresenta a Travessia Essencial como um grupo fechado de aprofundament
 
 Informações principais da jornada:
 
-- **Período:** agosto a dezembro de 2026
+- **Período:** fevereiro a junho de 2027
 - **Formato:** online pelo Zoom
-- **Encontros:** semanais, às terças-feiras
-- **Duração:** 1h30 por encontro
-- **Dezembro:** somente 1 encontro de fechamento do ciclo
-- **Investimento:** R$ 130,00 por mês
+- **Encontros:** semanais, às terças-feiras, das 19h às 21h
+- **Duração:** 2h por encontro
+- **Junho:** fechamento e integração do ciclo
+- **Investimento:** R$ 160,00 por mês
 - **Formato do grupo:** grupo fechado de aprofundamento
 
 A proposta trabalha quatro pilares: direção interior, verdade interna, criança ferida e responsabilidade interior.
