@@ -12,7 +12,7 @@ Informações principais da jornada:
 - **Formato:** online pelo Zoom
 - **Encontros:** semanais, às terças-feiras, das 19h às 21h
 - **Duração:** 2h por encontro
-- **Junho:** fechamento e integração do ciclo
+- **Junho:** somente 1 encontro de fechamento do ciclo
 - **Investimento:** R$ 160,00 por mês
 - **Formato do grupo:** grupo fechado de aprofundamento
 
